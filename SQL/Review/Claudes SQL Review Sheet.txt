@@ -1,0 +1,196 @@
+# SQL Review Questions
+
+## Fundamentals
+
+- What does SQL stand for and what is it used for?
+- What is the difference between a relational database and a non-relational database?
+- What are the main sub-languages of SQL (DDL, DML, DQL, DCL, TCL) and what does each one handle?
+- What is a schema?
+- What is the difference between a database and a schema in MySQL?
+
+## Data Definition (DDL)
+
+- What does `CREATE TABLE` do and what are its required components?
+- What is the difference between `DROP`, `TRUNCATE`, and `DELETE`?
+- What does `ALTER TABLE` do? What kinds of changes can you make with it?
+- What are the most common SQL data types and when would you use each?
+- What is the difference between `CHAR` and `VARCHAR`?
+- What is the difference between `FLOAT`, `DOUBLE`, and `DECIMAL`?
+- What does `AUTO_INCREMENT` do?
+- What is a default value and how do you set one?
+
+## Constraints
+
+- What is a primary key and why does every table need one?
+- What is a foreign key and what problem does it solve?
+- What is the difference between `UNIQUE` and `PRIMARY KEY`?
+- What does `NOT NULL` enforce?
+- What is a `CHECK` constraint?
+- What is referential integrity?
+- What happens when you try to delete a row that is referenced by a foreign key?
+- What are `ON DELETE CASCADE` and `ON DELETE SET NULL`?
+
+## Basic Queries (DQL)
+
+- What is the order of execution of a SQL query vs. the order you write it?
+- What does `SELECT DISTINCT` do?
+- What is the difference between `WHERE` and `HAVING`?
+- How does `ORDER BY` work and what is the default sort direction?
+- What does `LIMIT` do?
+- How do you alias a column? A table?
+- What does `BETWEEN` do and is it inclusive?
+- How does `IN` work and when would you use it instead of multiple `OR` conditions?
+- How does `LIKE` work? What do `%` and `_` represent?
+- How do you filter for `NULL` values? Why can't you use `= NULL`?
+
+## Filtering and Operators
+
+- What is the difference between `AND` and `OR` in a `WHERE` clause?
+- What does `NOT` do and where can you use it?
+- What is operator precedence in SQL and why do parentheses matter?
+- What is the difference between `=` and `<>` (or `!=`)?
+
+## Aggregate Functions and Grouping
+
+- What are the five standard aggregate functions?
+- What does `GROUP BY` do?
+- Why can't you use a `WHERE` clause to filter aggregated results?
+- What happens if you put a non-aggregated column in your `SELECT` without including it in `GROUP BY`?
+- What is the difference between `COUNT(*)`, `COUNT(column)`, and `COUNT(DISTINCT column)`?
+- How do `NULL` values affect aggregate functions?
+
+## Joins
+
+- What is a join and why do we need them?
+- What is the difference between `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, and `FULL OUTER JOIN`?
+- What is a cross join and when would you use one?
+- What is a self join and when is it useful?
+- What is the difference between `JOIN ... ON` and `JOIN ... USING`?
+- What happens when you join two tables and the join condition matches multiple rows?
+- What is a Cartesian product and how do you accidentally create one?
+- Does MySQL support `FULL OUTER JOIN`? If not, how do you simulate it?
+
+## Subqueries
+
+- What is a subquery and where can you use one?
+- What is the difference between a correlated and a non-correlated subquery?
+- What does `EXISTS` do and how does it differ from `IN`?
+- When would you use a subquery in the `FROM` clause (derived table)?
+- Can a subquery return multiple columns? Multiple rows?
+- What is a scalar subquery?
+
+## Common Table Expressions (CTEs)
+
+- What is a CTE and how does it differ from a subquery?
+- What is the syntax for a CTE?
+- Can you chain multiple CTEs in a single query?
+- What is a recursive CTE and what are its two parts?
+- What are some real-world use cases for recursive CTEs?
+- Does a CTE improve query performance or is it just for readability?
+
+## Set Operations
+
+- What is the difference between `UNION` and `UNION ALL`?
+- What are `INTERSECT` and `EXCEPT`?
+- What rules must the queries follow to be combined with set operations?
+- Does MySQL support `INTERSECT` and `EXCEPT`?
+
+## Data Manipulation (DML)
+
+- What is the syntax for `INSERT INTO`?
+- How do you insert multiple rows in a single statement?
+- What does `INSERT INTO ... SELECT` do?
+- What is the syntax for `UPDATE` and why is the `WHERE` clause critical?
+- What is the syntax for `DELETE` and what happens if you forget the `WHERE` clause?
+- What does `REPLACE` do in MySQL?
+- What does `INSERT ... ON DUPLICATE KEY UPDATE` do?
+
+## Transactions and Concurrency
+
+- What is a transaction?
+- What do `COMMIT` and `ROLLBACK` do?
+- What does `START TRANSACTION` do in MySQL?
+- What are the ACID properties and what does each one mean?
+- What is autocommit and how does it work in MySQL?
+- What is a deadlock?
+- What are isolation levels and why do they matter?
+
+## Indexes
+
+- What is an index and why does it speed up queries?
+- What is the tradeoff of adding indexes?
+- What is the difference between a clustered and a non-clustered index?
+- What is a composite index and does column order matter?
+- When would you choose not to add an index?
+- What does `EXPLAIN` tell you about how a query uses indexes?
+
+## Views
+
+- What is a view?
+- What is the difference between a view and a table?
+- Can you `INSERT`, `UPDATE`, or `DELETE` through a view?
+- When would you use a view?
+- What is a materialized view and does MySQL support it?
+
+## Window Functions
+
+- What is a window function and how does it differ from an aggregate function with `GROUP BY`?
+- What does the `OVER()` clause do?
+- What does `PARTITION BY` do inside `OVER()`?
+- What does `ORDER BY` do inside `OVER()`?
+- What is the difference between `ROW_NUMBER()`, `RANK()`, and `DENSE_RANK()`?
+- What do `LAG()` and `LEAD()` do?
+- What are `FIRST_VALUE()` and `LAST_VALUE()`?
+- What is a window frame and what does `ROWS BETWEEN ... AND ...` specify?
+- What is the difference between `ROWS` and `RANGE` in a frame clause?
+- Can you use multiple different window functions in the same query?
+
+## Stored Programs and Procedural SQL
+
+- What is the difference between a stored procedure and a stored function (UDF)?
+- What are `IN`, `OUT`, and `INOUT` parameters?
+- Why do you need `DELIMITER` in the MySQL command-line client?
+- What is the difference between `DECLARE` variables and `@` user-defined variables?
+- What are the three looping constructs in MySQL and how do they differ?
+- What is a cursor and when would you use one?
+- What is the required declaration order inside a `BEGIN...END` block?
+- What does `DECLARE CONTINUE HANDLER FOR NOT FOUND` do?
+- What is the difference between a `CONTINUE` handler and an `EXIT` handler?
+- What is a trigger and what are the six timing/event combinations?
+- What are `OLD` and `NEW` in a trigger and when is each available?
+- Can a trigger modify the table it's triggered on?
+- What is an event in MySQL?
+
+## Data Control (DCL) and Security
+
+- What do `GRANT` and `REVOKE` do?
+- What is the principle of least privilege?
+- What is SQL injection and how do you prevent it?
+
+## Functions and Expressions
+
+- What are some common string functions (`CONCAT`, `SUBSTRING`, `TRIM`, `UPPER`, `LOWER`, `LENGTH`, `REPLACE`)?
+- What are some common date functions (`NOW`, `CURDATE`, `DATE_ADD`, `DATEDIFF`, `DATE_FORMAT`)?
+- What does `COALESCE` do and when is it useful?
+- What does `IFNULL` do in MySQL?
+- What is the difference between `CAST` and `CONVERT`?
+- How does the `CASE` expression work in a `SELECT` statement?
+
+## Normalization and Design
+
+- What is normalization and why does it matter?
+- What is first normal form (1NF)?
+- What is second normal form (2NF)?
+- What is third normal form (3NF)?
+- What is denormalization and when might you choose it?
+- What is a junction table and when do you need one?
+- What is the difference between one-to-one, one-to-many, and many-to-many relationships?
+- What is an ER diagram?
+
+## Performance and Optimization
+
+- What is a query execution plan and how do you read one?
+- What are some common causes of slow queries?
+- When is a full table scan acceptable?
+- What is the N+1 query problem?
+- Why is `SELECT *` generally discouraged in production code?

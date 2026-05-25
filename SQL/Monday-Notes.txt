@@ -1,0 +1,116 @@
+## Notes from training Monday 4/6:
+
+
+
+DQL - Query Language - selecting and getting results
+ - SELECT
+
+
+DCL - Data Control Language - access control - security, users, groups, roles
+ - GRANT
+ - REVOKE
+
+
+DML - Data Manipulation Language - 
+ - INSERT
+ - UPDATE
+ - DELETE
+ - TRUNCATE
+
+
+DDL - Data Definition Language - creating or altering "schema"
+ - CREATE
+ - ALTER
+ - DROP
+ - CONSTRAINT, UNIQUE, PRIMARY KEY
+
+
+TCL - Transaction Control Language - transactions are units of work, and we treat them in special ways in order to conform to ACID
+ - BEGIN
+ - SAVEPOINT
+ - ROLLBACK
+ - COMMIT
+
+
+ACID
+ - Atomicity - The transaction should be indivisible like an atom, all changes in a single "unit of work" should either be committed or not, and should be done so atomically.
+ - Consistency - A transaction should only move the database from valid state to valid state, no invalid state in between (all done atomically)
+ - Isolation - Two transactions should be isolated and not impact one another (kind of)
+ - Durability - Once committed, some work cannot be undone by accident like if the database crashes.
+
+
+
+Opinionation - There is an intended way to do things, the closer you adhere to the opinionated nature of things the greater you can leverage the systems put in place. It comes down to efficiency, the system was designed to work in a particular way, and deviating from that way leaves those effeciencies behind.
+
+
+Normalization - opinionation for database schema - best practices laid out to make best use of RDMS. This is theory about how to best build relational database tables
+A way to arrange tables so they have the minimal amount of data per table. Don't need to repeat information. 
+
+1st Normal Form - must have the ability to uniquely identify any row in a table - basically have a primary key. And all data should be atomic.
+2nd Normal Form - you must already be in 1st normal form. No columns should be dependent on part of the key - no partial dependencies allowed
+3rd Normal Form - you must already be in 2nd normal form. No transitive partial (or full?) dependencies 
+
+Primary Key Advice: Always have a dedicated primary key field that has nothing to do with the rest of the "relation", the rest of the data we are capturing in the table
+
+
+
+Indexes - increase query performance by moving a subset of data from a the table into a smaller copy of the table
+
+
+View - saved and named query. The query that is written is saved as a "view" and we can query that view as though it were a table. When we do this, the underlying query is run.
+
+
+Materialized view - a view with caching, basically the result set is also stored to speed up querying that view. The data can be refreshed, which re-runs the original query.
+
+
+
+Different JOINs:
+INNER JOIN - the default - intersection
+OUTER JOIN - everything
+LEFT JOIN - Show all data from left table, and matching data from right
+RIGHT JOIN - opposite direction from above
+
+CROSS JOIN - The dot product join - all rows from table A correspond to table B
+SELF JOIN - join a table to itself
+NATURAL JOIN - If two tables have a column with same name and same data type you can join them without an ON clause and the RDBMS will assume you want to join on that column
+
+
+Joins do not require foreign keys! Foreign keys aren't about joining, though they usually show us good candidates for performing joins. Foreign keys are about REFERENTIAL INTEGRITY
+
+
+
+Set operations:
+UNION - "add" two sets together - like a full join
+INTERSECT - results contain members that are in both sets - like an inner join
+MINUS / EXCEPT - All results in query 1 with all results from query 2 subtracted from the query 1 result set. Ordering matters here, A-B != B-A
+
+
+
+Modeling the multiplicities (one to many, many to many, one to one)
+
+# one-to-one
+# foreign key and the foreign key column is unique
+
+# one-to-many
+# foreign key
+
+# many-to-many
+# junction table with foreign keys that point out to the other two tables
+
+
+
+Scalar functions - X inputs -> x outputs
+LCASE
+UCASE
+CONCAT
+
+Aggregate functions - X inputs -> exactly one output
+COUNT
+AVG
+SUM
+
+
+
+
+
+

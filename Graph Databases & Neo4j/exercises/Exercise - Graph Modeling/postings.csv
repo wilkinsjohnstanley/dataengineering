@@ -1,0 +1,101 @@
+posting_id,job_title,posted_date,salary_min,salary_max,company_name,company_industry,city,state,country,required_skills
+P0001,Database Administrator,2025-10-30,129299,158311,Helios Robotics,Hardware,Austin,TX,USA,mysql|git|postgres|linux
+P0002,Frontend Engineer,2025-04-12,108070,135234,Northwind Analytics,Data & Analytics,Austin,TX,USA,graphql|git|javascript|react
+P0003,Engineering Manager,2025-05-23,188746,215969,Cobalt Cloud,Cloud Infrastructure,Vancouver,BC,Canada,postgres|aws|python|kubernetes|java|git
+P0004,Data Engineer,2026-01-09,118349,141388,Blue Harbor Financial,Finance,Denver,CO,USA,spark|aws|docker|postgres|kafka|python
+P0005,DevOps Engineer,2025-12-05,137403,159985,Polaris Aerospace,Aerospace,Seattle,WA,USA,terraform|kubernetes|git|aws|linux
+P0006,Data Scientist,2025-11-22,153027,180655,Quill & Ink Publishing,Media,Seattle,WA,USA,spark|scikit-learn|pytorch
+P0007,Backend Engineer,2025-07-14,126641,153506,Fernwood Health,Healthcare,Denver,CO,USA,java|go|postgres|git|docker
+P0008,Machine Learning Engineer,2025-07-25,152196,194629,Cobalt Cloud,Cloud Infrastructure,Vancouver,BC,Canada,python|scikit-learn|docker|git|tensorflow
+P0009,Machine Learning Engineer,2025-03-15,174921,213506,Helios Robotics,Hardware,New York,NY,USA,scikit-learn|spark|git|kubernetes|docker
+P0010,Machine Learning Engineer,2025-09-18,169411,207805,Fernwood Health,Healthcare,New York,NY,USA,docker|git|tensorflow|pytorch|kubernetes
+P0011,DevOps Engineer,2025-07-17,153216,176808,Helios Robotics,Hardware,Austin,TX,USA,azure|linux|docker|aws
+P0012,Frontend Engineer,2026-01-29,122338,150576,Tidepool Games,Gaming,Toronto,ON,Canada,git|javascript|react
+P0013,Database Administrator,2025-09-17,114617,148863,Ironside Security,Cybersecurity,Seattle,WA,USA,redis|postgres|mongodb|mysql
+P0014,Senior Software Engineer,2026-02-03,172579,213516,Cobalt Cloud,Cloud Infrastructure,San Francisco,CA,USA,go|kubernetes|linux|postgres
+P0015,Site Reliability Engineer,2026-02-18,145621,181631,Northwind Analytics,Data & Analytics,London,England,UK,kubernetes|python|go
+P0016,Machine Learning Engineer,2025-02-05,152892,191483,Blue Harbor Financial,Finance,Austin,TX,USA,pytorch|spark|docker
+P0017,Site Reliability Engineer,2026-01-22,156618,192192,Fernwood Health,Healthcare,Boston,MA,USA,linux|go|kubernetes|git
+P0018,Engineering Manager,2025-05-07,198361,228575,Meridian Biotech,Biotech,New York,NY,USA,git|aws|kubernetes|postgres|java|python
+P0019,Data Scientist,2025-04-28,125689,164966,Helios Robotics,Hardware,Denver,CO,USA,pytorch|python|spark|postgres
+P0020,Senior Software Engineer,2025-03-09,147321,184168,Northwind Analytics,Data & Analytics,Denver,CO,USA,postgres|aws|rust|linux
+P0021,Engineering Manager,2025-08-05,190488,218450,Tidepool Games,Gaming,London,England,UK,kubernetes|java|python|git|postgres|aws
+P0022,Frontend Engineer,2026-02-14,127064,168476,Mosaic Retail,Retail,Austin,TX,USA,javascript|vue|react
+P0023,Senior Software Engineer,2026-03-24,151232,188805,Blue Harbor Financial,Finance,New York,NY,USA,go|docker|linux|aws|rust|java
+P0024,Senior Software Engineer,2025-07-28,148208,169865,Mosaic Retail,Retail,Vancouver,BC,Canada,java|rust|go
+P0025,DevOps Engineer,2025-07-19,153332,186473,Mosaic Retail,Retail,New York,NY,USA,azure|linux|aws
+P0026,Machine Learning Engineer,2026-01-18,158861,201686,Mosaic Retail,Retail,San Francisco,CA,USA,tensorflow|scikit-learn|git|pytorch|python|aws
+P0027,Backend Engineer,2025-04-06,134142,169765,Northwind Analytics,Data & Analytics,Austin,TX,USA,python|kubernetes|java|graphql
+P0028,Senior Software Engineer,2025-12-03,167125,194832,Tidepool Games,Gaming,Seattle,WA,USA,java|rust|python|postgres|aws|git
+P0029,Security Engineer,2025-07-22,145366,173910,Tidepool Games,Gaming,Vancouver,BC,Canada,git|aws|linux|kubernetes
+P0030,Data Engineer,2025-02-07,129982,160342,Cobalt Cloud,Cloud Infrastructure,San Francisco,CA,USA,python|pandas|spark
+P0031,Site Reliability Engineer,2025-08-13,143690,168030,Blue Harbor Financial,Finance,Vancouver,BC,Canada,kubernetes|terraform|docker|go|git
+P0032,Site Reliability Engineer,2025-02-23,155043,196472,Meridian Biotech,Biotech,San Francisco,CA,USA,git|linux|python
+P0033,Data Engineer,2025-06-25,144154,167661,Quill & Ink Publishing,Media,Seattle,WA,USA,postgres|git|airflow|aws
+P0034,Data Scientist,2025-01-23,141561,177569,Cobalt Cloud,Cloud Infrastructure,San Francisco,CA,USA,python|git|postgres|pytorch|scikit-learn
+P0035,Software Engineer,2025-01-05,115876,144459,Ironside Security,Cybersecurity,Boston,MA,USA,docker|git|redis|typescript
+P0036,Senior Software Engineer,2025-01-22,162877,184057,Helios Robotics,Hardware,Boston,MA,USA,linux|git|go|rust|java
+P0037,Machine Learning Engineer,2026-03-29,174455,206179,Ironside Security,Cybersecurity,Austin,TX,USA,scikit-learn|pytorch|tensorflow|aws
+P0038,Frontend Engineer,2025-06-20,112757,138081,Tidepool Games,Gaming,Boston,MA,USA,vue|javascript|typescript|react
+P0039,Frontend Engineer,2025-04-24,113742,138958,Cobalt Cloud,Cloud Infrastructure,New York,NY,USA,vue|javascript|git
+P0040,Data Scientist,2025-06-18,135000,162457,Mosaic Retail,Retail,Denver,CO,USA,python|postgres|pandas|pytorch
+P0041,Machine Learning Engineer,2025-10-25,156506,197526,Helios Robotics,Hardware,San Francisco,CA,USA,git|kubernetes|python|docker|tensorflow|pytorch
+P0042,Machine Learning Engineer,2025-07-17,164548,198787,Northwind Analytics,Data & Analytics,Seattle,WA,USA,kubernetes|docker|aws|spark|python
+P0043,Security Engineer,2025-12-07,136454,179679,Blue Harbor Financial,Finance,San Francisco,CA,USA,python|docker|linux|kubernetes|aws|git
+P0044,Backend Engineer,2025-12-23,136737,160820,Tidepool Games,Gaming,Denver,CO,USA,kubernetes|redis|graphql|go|postgres
+P0045,Machine Learning Engineer,2025-05-27,151286,185063,Polaris Aerospace,Aerospace,Boston,MA,USA,tensorflow|aws|scikit-learn|spark|python|git
+P0046,Data Scientist,2026-02-11,144879,186332,Greenfield Logistics,Logistics,London,England,UK,git|pytorch|spark|pandas|postgres
+P0047,Engineering Manager,2025-03-17,184299,221189,Fernwood Health,Healthcare,Seattle,WA,USA,python|java|aws|git|kubernetes
+P0048,Software Engineer,2026-01-03,110569,150599,Northwind Analytics,Data & Analytics,New York,NY,USA,docker|redis|javascript
+P0049,Engineering Manager,2025-04-23,188095,216089,Greenfield Logistics,Logistics,Toronto,ON,Canada,git|python|postgres|java
+P0050,Data Engineer,2025-08-26,130222,151867,Meridian Biotech,Biotech,Vancouver,BC,Canada,spark|pandas|kafka|gcp
+P0051,Database Administrator,2025-03-23,124511,154908,Polaris Aerospace,Aerospace,Vancouver,BC,Canada,linux|aws|git|redis|mongodb|mysql
+P0052,Engineering Manager,2025-05-03,183493,228127,Mosaic Retail,Retail,Toronto,ON,Canada,git|aws|kubernetes|postgres
+P0053,Machine Learning Engineer,2025-02-11,168381,197743,Mosaic Retail,Retail,Seattle,WA,USA,aws|kubernetes|tensorflow|git
+P0054,Data Engineer,2025-06-19,127551,170290,Fernwood Health,Healthcare,New York,NY,USA,airflow|spark|gcp|git
+P0055,Site Reliability Engineer,2025-01-04,137040,163817,Mosaic Retail,Retail,Chicago,IL,USA,go|aws|git|linux|terraform|python
+P0056,Backend Engineer,2025-09-06,142965,176695,Quill & Ink Publishing,Media,Chicago,IL,USA,docker|postgres|redis|kubernetes
+P0057,Software Engineer,2025-07-21,116917,159171,Greenfield Logistics,Logistics,Denver,CO,USA,go|docker|linux|typescript|redis|python
+P0058,Security Engineer,2025-06-17,137750,178811,Tidepool Games,Gaming,Austin,TX,USA,linux|kubernetes|git|python|docker|aws
+P0059,Data Scientist,2025-01-10,136059,181002,Mosaic Retail,Retail,Denver,CO,USA,tensorflow|spark|pytorch|scikit-learn|python|pandas
+P0060,Engineering Manager,2025-05-07,186467,213814,Polaris Aerospace,Aerospace,Austin,TX,USA,git|python|postgres
+P0061,Data Scientist,2025-04-22,129993,157809,Northwind Analytics,Data & Analytics,London,England,UK,git|postgres|python|tensorflow
+P0062,DevOps Engineer,2025-10-24,150129,182216,Meridian Biotech,Biotech,San Francisco,CA,USA,gcp|azure|python|aws
+P0063,Software Engineer,2026-03-12,117195,149493,Quill & Ink Publishing,Media,London,England,UK,javascript|java|linux|python|postgres|go
+P0064,Database Administrator,2025-12-05,131090,169634,Tidepool Games,Gaming,Seattle,WA,USA,mongodb|linux|redis
+P0065,Backend Engineer,2025-08-10,136218,167399,Helios Robotics,Hardware,Vancouver,BC,Canada,graphql|docker|java
+P0066,Backend Engineer,2025-08-27,138177,163190,Cobalt Cloud,Cloud Infrastructure,Toronto,ON,Canada,go|kubernetes|redis|docker|graphql|postgres
+P0067,Frontend Engineer,2026-01-20,113794,144355,Meridian Biotech,Biotech,London,England,UK,javascript|react|vue|git
+P0068,DevOps Engineer,2025-09-07,146895,179313,Tidepool Games,Gaming,London,England,UK,aws|python|linux|azure|gcp
+P0069,Data Scientist,2026-01-04,136152,165315,Ironside Security,Cybersecurity,San Francisco,CA,USA,python|tensorflow|pandas|git|postgres
+P0070,Frontend Engineer,2025-04-24,129843,157717,Mosaic Retail,Retail,Vancouver,BC,Canada,git|vue|graphql|javascript|react|typescript
+P0071,Frontend Engineer,2025-06-30,115033,156789,Meridian Biotech,Biotech,New York,NY,USA,vue|graphql|react|typescript|git
+P0072,Engineering Manager,2026-01-16,185047,213284,Mosaic Retail,Retail,San Francisco,CA,USA,python|java|aws|git
+P0073,Site Reliability Engineer,2025-07-04,141276,168366,Meridian Biotech,Biotech,Boston,MA,USA,linux|git|aws|kubernetes|docker|python
+P0074,Data Engineer,2025-05-30,138200,175702,Quill & Ink Publishing,Media,Austin,TX,USA,postgres|python|docker|git
+P0075,Engineering Manager,2025-01-27,178361,198762,Fernwood Health,Healthcare,Toronto,ON,Canada,kubernetes|git|postgres|java|python
+P0076,Machine Learning Engineer,2025-03-18,171939,194080,Mosaic Retail,Retail,Seattle,WA,USA,spark|pytorch|aws|kubernetes|python|git
+P0077,Security Engineer,2025-08-15,143132,167013,Quill & Ink Publishing,Media,Seattle,WA,USA,docker|git|linux|aws|kubernetes|python
+P0078,Machine Learning Engineer,2025-04-19,155006,193638,Tidepool Games,Gaming,Chicago,IL,USA,pytorch|scikit-learn|kubernetes
+P0079,Machine Learning Engineer,2025-07-29,150146,178005,Cobalt Cloud,Cloud Infrastructure,Seattle,WA,USA,git|pytorch|spark|python
+P0080,DevOps Engineer,2025-05-25,140398,169941,Meridian Biotech,Biotech,London,England,UK,kubernetes|docker|terraform
+P0081,Engineering Manager,2025-10-06,197524,225172,Mosaic Retail,Retail,Seattle,WA,USA,git|postgres|java|kubernetes|python
+P0082,Data Scientist,2025-11-01,154766,183470,Cobalt Cloud,Cloud Infrastructure,Boston,MA,USA,pandas|python|git|scikit-learn
+P0083,Engineering Manager,2025-02-11,189390,213464,Tidepool Games,Gaming,San Francisco,CA,USA,git|aws|kubernetes|java|postgres|python
+P0084,Security Engineer,2026-01-27,159069,189630,Northwind Analytics,Data & Analytics,Chicago,IL,USA,python|git|linux|aws|docker
+P0085,Database Administrator,2025-04-03,106318,151099,Quill & Ink Publishing,Media,London,England,UK,redis|linux|git|mongodb
+P0086,Security Engineer,2026-03-16,137989,173390,Greenfield Logistics,Logistics,Toronto,ON,Canada,kubernetes|aws|docker|git|python
+P0087,Data Engineer,2025-06-11,137730,173965,Ironside Security,Cybersecurity,Chicago,IL,USA,gcp|docker|python|airflow|pandas
+P0088,Machine Learning Engineer,2025-01-28,170314,203558,Ironside Security,Cybersecurity,Seattle,WA,USA,git|spark|scikit-learn
+P0089,Data Scientist,2025-03-09,145402,190189,Polaris Aerospace,Aerospace,Denver,CO,USA,git|spark|python|pandas|scikit-learn|pytorch
+P0090,Machine Learning Engineer,2025-10-10,148978,169923,Mosaic Retail,Retail,Toronto,ON,Canada,tensorflow|aws|spark|python
+P0091,Frontend Engineer,2025-08-01,132571,156288,Helios Robotics,Hardware,New York,NY,USA,javascript|typescript|vue|react|graphql|git
+P0092,DevOps Engineer,2026-01-18,139967,178030,Mosaic Retail,Retail,New York,NY,USA,linux|kubernetes|docker|git
+P0093,Data Engineer,2025-06-02,140319,173915,Helios Robotics,Hardware,San Francisco,CA,USA,docker|postgres|python|kafka|aws
+P0094,Security Engineer,2025-06-14,163352,188221,Tidepool Games,Gaming,Toronto,ON,Canada,docker|kubernetes|aws|linux|git|python
+P0095,Data Scientist,2025-12-28,143736,176285,Meridian Biotech,Biotech,New York,NY,USA,spark|python|scikit-learn|pytorch
+P0096,Frontend Engineer,2026-03-24,121230,142443,Greenfield Logistics,Logistics,Boston,MA,USA,graphql|git|react|javascript
+P0097,DevOps Engineer,2025-12-02,154833,189805,Helios Robotics,Hardware,Vancouver,BC,Canada,azure|linux|python
+P0098,Data Engineer,2026-03-13,140609,169293,Helios Robotics,Hardware,Toronto,ON,Canada,git|gcp|spark|docker|kafka
+P0099,Database Administrator,2025-04-27,115376,155914,Polaris Aerospace,Aerospace,Chicago,IL,USA,git|linux|postgres|aws|redis|mysql
+P0100,Engineering Manager,2025-01-15,178225,223140,Helios Robotics,Hardware,Chicago,IL,USA,kubernetes|java|aws

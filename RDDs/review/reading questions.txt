@@ -1,0 +1,44 @@
+# RDDs — Reading Questions
+
+Use these as you work through the readings. They're designed to focus your attention on the most important concepts as you read.
+
+## Introduction to RDDs
+
+1. What does RDD stand for, and what are the five core properties of every RDD?
+2. Why are RDDs immutable, and how does that connect to Spark's fault tolerance?
+3. Explain lazy evaluation in your own words. Why doesn't Spark execute each transformation immediately?
+4. Give two reasons why understanding RDDs matters even though DataFrames are preferred for most work.
+
+## Transformations
+
+5. Define narrow vs. wide transformations. Classify each of the following and explain why: `map`, `filter`, `groupByKey`, `distinct`, `repartition`.
+6. What is a "shuffle," and why is it typically the bottleneck in a Spark job?
+7. What is the difference between `map`, `flatMap`, and `mapPartitions`? When would you choose `mapPartitions` over `map`?
+8. When should you use `coalesce` vs. `repartition`?
+
+## Actions
+
+9. What's the difference between a transformation and an action? What's the simplest test to tell them apart?
+10. Why is `collect()` dangerous on large RDDs, and what should you use instead to inspect data?
+11. What does `reduce` require of its function, and what does `aggregate` let you do that `reduce` and `fold` don't?
+12. Multiple actions on the same RDD trigger multiple full executions. Describe a scenario where this hurts performance, and explain how `cache()` fixes it.
+
+## Key-Value (Pair) RDDs
+
+13. What makes a Pair RDD different from a regular RDD, and why does that unlock operations like joins and grouping?
+14. Compare `reduceByKey` and `groupByKey` for 1 million records across 100 partitions. How many values cross the network in each case?
+15. In what situation would you explicitly call `partitionBy` on a Pair RDD?
+
+## Loading and Saving Data
+
+16. Why does the RDD API have no built-in CSV or JSON reader? What does the DataFrame API handle for you that you'd have to do manually?
+17. When you call `saveAsTextFile`, how is the output structured? How do you control the number of output files?
+18. Name one case where reaching for the RDD API for I/O is still the right call over the DataFrame API.
+
+## Shared Variables — Broadcast & Accumulators
+
+19. What problem does a broadcast variable solve? Why is it sent once per executor instead of once per task?
+20. What's the rough size limit on a broadcast variable, and what should you do if your lookup data exceeds it?
+21. What is the direction-of-flow difference between a broadcast variable and an accumulator? (Driver↔Executor)
+22. Why are accumulators "write-only on executors, read-only on the driver"?
+23. Explain the double-counting problem. Why are accumulator values reliable inside actions but unreliable inside transformations?
